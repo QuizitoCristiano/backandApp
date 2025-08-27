@@ -1,0 +1,15 @@
+POST http://localhost:3333/courses
+Content-Type: application/json
+
+{
+  "title": "Curso de React de Validadão",
+  "description": "Um curso completo de Node.js na versão 2"
+}
+
+
+
+
+
+###
+
+GET http://localhost:3333/courses
