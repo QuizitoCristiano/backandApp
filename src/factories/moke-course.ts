@@ -4,10 +4,12 @@ import { db } from "../database/client.ts";
 
 
 
-export async function mockCourse() {
+export async function mockCourse(title?: string) {
   const result = await db.insert(courses).values({
-    title: faker.lorem.words(4),
+    title: title ?? faker.lorem.words(4),
   }).returning()
+
+  
 
   return result[0]
 }

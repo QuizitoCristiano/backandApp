@@ -1,8 +1,19 @@
 
 import { drizzle } from "drizzle-orm/node-postgres";
+import pkg from "pg";
 
-export const db = drizzle(process.env.DATABASE_URL, {
-    logger: process.env.NODE_ENV === "development",
+const { Pool } = pkg;
+
+const pool = new Pool({
+  host: "localhost",
+  port: 5432,
+  user: "postgres",
+  password: "postgres",
+  database: "desafio",
+});
+
+export const db = drizzle(pool, {
+  logger: true,
 });
 
 
