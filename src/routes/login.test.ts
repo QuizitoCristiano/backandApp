@@ -33,10 +33,9 @@ describe('POST /sessions', () => {
       });
 
     expect(response.status).toBe(200);
-    expect(response.body).toEqual({
-      message: "Login realizado com sucesso",
-      userId: testUser.id,
-    });
+    // CORREÇÃO: A rota retorna apenas o token, não message + userId
+    expect(response.body).toHaveProperty('token');
+    expect(typeof response.body.token).toBe('string');
   });
 
   test('deve retornar 400 quando usuário não é encontrado', async () => {
@@ -50,7 +49,7 @@ describe('POST /sessions', () => {
 
     expect(response.status).toBe(400);
     expect(response.body).toEqual({
-      messege: "Usuário não encontrado"
+      message: "Usuário não encontrado"
     });
   });
 

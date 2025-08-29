@@ -1,26 +1,28 @@
 POST http://localhost:3333/courses
 Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMjUxNmM5ZC1jN2RmLTQ0YTctOTgyZi00NDk5M2VkMjM1YTAiLCJyb2xlIjoibWFuYWdlciIsImlhdCI6MTc1NjM5MTIxNH0.T7SC3b0dOVK0s0cKIgNGz9MzysSUKc_Xx4C-j1Z2Xkg
+
 
 {
-  "title": "Curso de React de Validadão 2 hahaha!",
-  "description": "Um curso completo de Node.js na versão 2"
+  "title": "Curso de React de Validadão 2 verificaçã 4536",
+  "description": "Um curso completo de Node 232323.js na versão 2"
 }
 
 
-
+# ::Cesar.Silva1@live.com
 
 
 ###
 
-GET http://localhost:3333/courses
-
+GET http://localhost:3333/courses/6f140f2-f66c-452d-a157-b7da5859ada4
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMjUxNmM5ZC1jN2RmLTQ0YTctOTgyZi00NDk5M2VkMjM1YTAiLCJyb2xlIjoibWFuYWdlciIsImlhdCI6MTc1NjM5MTIxNH0.T7SC3b0dOVK0s0cKIgNGz9MzysSUKc_Xx4C-j1Z2Xkg
 
 ###
 POST http://localhost:3333/sessions
 Content-Type: application/json
 
 {
-  "email": "Isabella56@gmail.com",
+  "email": "Cesar.Silva1@live.com",
   "password": "123456"
 
 }

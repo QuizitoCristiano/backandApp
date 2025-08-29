@@ -130,7 +130,7 @@ npm install
 ### 3. Configure as variáveis de ambiente
 Crie um arquivo `.env` na raiz do projeto:
 ```env
-DATABASE_URL=postgresql://postgres:postgres@localhost:5432/novo_banco
+DATABASE_URL=postgresql://postgres:postgres@localhost:5432/desafio
 NODE_ENV=development
 ```
 

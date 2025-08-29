@@ -7,7 +7,7 @@ import {
   jsonSchemaTransform,
 } from "fastify-type-provider-zod";
 import { fastifySwagger } from "@fastify/swagger";
-import { CreateCourseRoute } from "./routes/create-courses.ts";
+import { createCourseRoute } from "./routes/create-courses.ts";
 import { getCoursesRoute } from "./routes/get-courses.ts";
 import { getCourseByIdRoute } from "./routes/get-course-by-id.ts";
 import ScalarAPIReference from "@scalar/fastify-api-reference";
@@ -51,7 +51,7 @@ if (process.env.NODE_ENV === "development") {
 server.setValidatorCompiler(validatorCompiler);
 server.setSerializerCompiler(serializerCompiler);
 
-server.register(CreateCourseRoute);
+server.register(createCourseRoute);
 server.register(getCoursesRoute);
 server.register(getCourseByIdRoute);
 server.register(loginRoute);
